@@ -1,0 +1,9 @@
+# .gitignore
+*.pyc
+__pycache__/
+*.o
+*.so
+build/
+.built
+*.built
+slurm-*.out
