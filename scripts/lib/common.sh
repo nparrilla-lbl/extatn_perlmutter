@@ -13,7 +13,7 @@ load_config() {
     [[ -f "$cfg" ]] || die "Config file not found: $cfg"
     # shellcheck disable=SC1090
     source "$cfg"
-    export PLATFORM CC CXX FC MPI_LIB BLAS_LIB GPU_CUDA CUDA_ARCH_BIN SRC_ROOT INSTALL_ROOT
+    export PLATFORM CC CXX FC MPI_LIB MPI_ROOT_DIR BLAS_LIB GPU_CUDA CUDA_ARCH_BIN SRC_ROOT INSTALL_ROOT
 
     if [[ "${CRAYPE_DYNAMIC:-0}" == "1" ]]; then
         export CRAYPE_LINK_TYPE=dynamic
@@ -46,6 +46,7 @@ clone_or_update() {
             git clone "$url" "$dest"
         fi
     fi
+    return 0
 }
 
 # Skip build if marker file exists, unless FORCE_REBUILD=1

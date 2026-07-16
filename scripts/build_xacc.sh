@@ -9,7 +9,7 @@ REPO_DIR="$SRC_ROOT/xacc"
 BUILD_DIR="$REPO_DIR/build"
 MARKER="$INSTALL_ROOT/xacc/.built"
 
-clone_or_update "https://github.com/eclipse/xacc" "$REPO_DIR"
+clone_or_update "https://github.com/ORNL-QCI/xacc.git" "$REPO_DIR"
 
 if already_built "$MARKER"; then exit 0; fi
 

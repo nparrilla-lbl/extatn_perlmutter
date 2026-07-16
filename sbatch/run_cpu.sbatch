@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A __YOUR_PROJECT__
+#SBATCH -A nstaff
 #SBATCH -C cpu
 #SBATCH -q regular
 #SBATCH -N 2

@@ -1,7 +1,7 @@
 # examples/bell_test.py — single-process sanity check of the tnqvm/exatn visitor
 import xacc
 
-qpu = xacc.getAccelerator('tnqvm', {'tnqvm-visitor': 'exatn'})
+qpu = xacc.getAccelerator('tnqvm', {'tnqvm-visitor': 'exatn', 'shots':1024})
 
 xacc.qasm('''
 .compiler xasm
@@ -15,4 +15,4 @@ Measure(q[1]);
 program = xacc.getCompiled('bell')
 buffer = xacc.qalloc(2)
 qpu.execute(buffer, program)
-buffer.print()
+print(buffer)
