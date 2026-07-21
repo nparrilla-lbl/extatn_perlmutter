@@ -12,8 +12,8 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 CONFIG="${1:?Usage: install.sh <config-file>}"
 
 "$SCRIPT_DIR/build_xacc.sh"  "$CONFIG"
-"$SCRIPT_DIR/build_exatn.sh" "$CONFIG"
-"$SCRIPT_DIR/build_tnqvm.sh" "$CONFIG"
+"$SCRIPT_DIR/build_exatn2.sh" "$CONFIG"
+"$SCRIPT_DIR/build_tnqvm2.sh" "$CONFIG"
 
 source "$SCRIPT_DIR/lib/common.sh"
 load_config "$CONFIG"
