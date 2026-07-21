@@ -27,4 +27,4 @@ export LD_LIBRARY_PATH="$(dirname $LIBGOMP_PATH):$LD_LIBRARY_PATH"
 
 #N_QUBITS="${N_QUBITS:-10}"
 
-srunsrun --mpi=pmix python3 "$REPO_ROOT/example/brickwork_1C_no_noise.py" #--n-qubits "$N_QUBITS"
+srun --mpi=pmix python3 "$REPO_ROOT/example/brickwork_1C_no_noise.py" #--n-qubits "$N_QUBITS"
