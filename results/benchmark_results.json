@@ -1,0 +1,14 @@
+{
+  "exatn-dm": {
+    "backend": "exatn-dm",
+    "tvd": 0.500000000000002,
+    "duration_sec": 32.12218968209345,
+    "ideal_duration_sec": 26.946829963009804,
+    "shots": 4096,
+    "raw_counts": {},
+    "n_qubits": 10,
+    "n_cycles": 8,
+    "total_magic_gates": 80,
+    "two_q_channel": "per_qubit_scoped_noise_qubits"
+  }
+}

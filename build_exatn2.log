@@ -1,0 +1,128 @@
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_vx=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for this output (/opt/cray/pe/lmod/lmod/init/bash)
+Shell debugging restarted
++ unset __lmod_vx
++ set -euo pipefail
++++ dirname ./scripts/build_exatn2.sh
+++ cd ./scripts
+++ pwd
++ SCRIPT_DIR=/pscratch/sd/n/nparr1/tnqvm-exatn-hpc/scripts
++ source /pscratch/sd/n/nparr1/tnqvm-exatn-hpc/scripts/lib/common.sh
+++ set -euo pipefail
++ load_config config/perlmutter-gpu.env
++ local cfg=config/perlmutter-gpu.env
++ [[ -f config/perlmutter-gpu.env ]]
++ source config/perlmutter-gpu.env
+++ PLATFORM=perlmutter
+++ CC=cc
+++ CXX=CC
+++ FC=ftn
+++ MPI_LIB=MPICH
+++ MPI_ROOT_DIR=/opt/cray/pe/mpich/9.0.1/ofi/intel/2022.1
+++ BLAS_LIB=MKL
+++ BLAS_PATH=/opt/intel/oneapi/mkl/2025.3/lib
+++ GPU_CUDA=CUDA
+++ CUDA_ARCH_BIN=80
+++ MODULES=(PrgEnv-gnu cmake cudatoolkit/12.2 craype-accel-nvidia80 python)
+++ CRAYPE_DYNAMIC=1
+++ SRC_ROOT=/pscratch/sd/n/nparr1/src/tnqvm-stack
+++ INSTALL_ROOT=/pscratch/sd/n/nparr1/tnqvm-stack-install
+++ export LD_LIBRARY_PATH=/pscratch/sd/n/nparr1/tnqvm-stack-install/exatn/lib:/opt/cray/pe/papi/7.2.0.2/lib64:/opt/intel/oneapi/mkl/2025.3/lib:/opt/intel/oneapi/compiler/2025.3/opt/compiler/lib:/opt/intel/oneapi/compiler/2025.3/lib:/xacc/lib:/exatn/lib:/opt/cray/pe/gcc/10.3.0/snos/lib64:/global/common/software/nersc9/darshan/default/lib:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/math_libs/12.9/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/extras/CUPTI/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/extras/Debugger/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/nvvm/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/lib64:/opt/cray/libfabric/1.22.0/lib64:/opt/cray/libfabric/default/lib64
+++ LD_LIBRARY_PATH=/pscratch/sd/n/nparr1/tnqvm-stack-install/exatn/lib:/opt/cray/pe/papi/7.2.0.2/lib64:/opt/intel/oneapi/mkl/2025.3/lib:/opt/intel/oneapi/compiler/2025.3/opt/compiler/lib:/opt/intel/oneapi/compiler/2025.3/lib:/xacc/lib:/exatn/lib:/opt/cray/pe/gcc/10.3.0/snos/lib64:/global/common/software/nersc9/darshan/default/lib:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/math_libs/12.9/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/extras/CUPTI/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/extras/Debugger/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/nvvm/lib64:/opt/nvidia/hpc_sdk/Linux_x86_64/25.5/cuda/12.9/lib64:/opt/cray/libfabric/1.22.0/lib64:/opt/cray/libfabric/default/lib64
+++ CMAKE_EXTRA_ARGS=(-DCUDA_HOST_COMPILER=CC)
++ export PLATFORM CC CXX FC MPI_LIB MPI_ROOT_DIR BLAS_LIB GPU_CUDA CUDA_ARCH_BIN SRC_ROOT INSTALL_ROOT
++ [[ 1 == \1 ]]
++ export CRAYPE_LINK_TYPE=dynamic
++ CRAYPE_LINK_TYPE=dynamic
++ log 'CRAYPE_LINK_TYPE=dynamic set (required for XACC plugin dlopen on Cray)'
++ echo -e '\033[1;34m[tnqvm-stack]\033[0m CRAYPE_LINK_TYPE=dynamic set (required for XACC plugin dlopen on Cray)'
+[1;34m[tnqvm-stack][0m CRAYPE_LINK_TYPE=dynamic set (required for XACC plugin dlopen on Cray)
++ [[ -n PrgEnv-gnu ]]
++ [[ 5 -gt 0 ]]
++ log 'Loading modules: PrgEnv-gnu cmake cudatoolkit/12.2 craype-accel-nvidia80 python'
++ echo -e '\033[1;34m[tnqvm-stack]\033[0m Loading modules: PrgEnv-gnu cmake cudatoolkit/12.2 craype-accel-nvidia80 python'
+[1;34m[tnqvm-stack][0m Loading modules: PrgEnv-gnu cmake cudatoolkit/12.2 craype-accel-nvidia80 python
++ module purge
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Unloading the cpe module is insufficient to restore the system defaults.
+Please run 'source /opt/cray/pe/cpe/25.09/restore_lmod_system_defaults.[csh|sh]'.
+ 
+Sourcing the above script is not necessary if swapping the cpe module with a different version.
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ for m in "${MODULES[@]}"
++ module load PrgEnv-gnu
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ for m in "${MODULES[@]}"
++ module load cmake
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ for m in "${MODULES[@]}"
++ module load cudatoolkit/12.2
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ for m in "${MODULES[@]}"
++ module load craype-accel-nvidia80
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ for m in "${MODULES[@]}"
++ module load python
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ mkdir -p /pscratch/sd/n/nparr1/src/tnqvm-stack /pscratch/sd/n/nparr1/tnqvm-stack-install
++ module purge
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 127

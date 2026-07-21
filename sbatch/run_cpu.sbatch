@@ -19,4 +19,4 @@ export LD_LIBRARY_PATH="$INSTALL_ROOT/xacc/lib:$INSTALL_ROOT/exatn/lib:${LD_LIBR
 N_QUBITS="${N_QUBITS:-24}"
 
 srun --ntasks=$((SLURM_JOB_NUM_NODES * 8)) --ntasks-per-node=8 \
-     python3 "$REPO_ROOT/examples/ghz_distributed.py" --n-qubits "$N_QUBITS"
+     python3 "$REPO_ROOT/example/ghz_distributed.py" --n-qubits "$N_QUBITS"
